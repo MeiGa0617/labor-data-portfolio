@@ -1,0 +1,311 @@
+{
+  "project_meta": {
+    "title": "劳务用工数据治理与人工费自动化对账体系",
+    "author": "MUHUIXIN",
+    "period": "2026年1月—8月"
+  },
+  "july_reconcile": {
+    "kpi": {
+      "total_workers": 167,
+      "orig_amount": 1085914.52,
+      "sys_amount": 1071188.72,
+      "final_amount": 1070385.88,
+      "saved_amount": 15528.64,
+      "rules_count": 11
+    },
+    "status_dist": {
+      "两边都有": 140,
+      "仅原表": 15,
+      "仅新算": 12
+    },
+    "team_summary": [
+      {
+        "team": "施工班组B组",
+        "count": 26,
+        "orig": 170880.0,
+        "sys": 166550.0,
+        "final": 165400.0,
+        "diff": 5480.0
+      },
+      {
+        "team": "木工A组",
+        "count": 20,
+        "orig": 164660.0,
+        "sys": 169498.4,
+        "final": 161213.3,
+        "diff": 3446.7
+      },
+      {
+        "team": "瓦工B组",
+        "count": 32,
+        "orig": 252800.0,
+        "sys": 259900.0,
+        "final": 249900.0,
+        "diff": 2900.0
+      },
+      {
+        "team": "施工班组D组",
+        "count": 5,
+        "orig": 53100.0,
+        "sys": 53100.0,
+        "final": 51750.0,
+        "diff": 1350.0
+      },
+      {
+        "team": "普工A组",
+        "count": 4,
+        "orig": 21360.0,
+        "sys": 20400.0,
+        "final": 20400.0,
+        "diff": 960.0
+      },
+      {
+        "team": "水电A组",
+        "count": 14,
+        "orig": 62800.0,
+        "sys": 63600.0,
+        "final": 62000.0,
+        "diff": 800.0
+      },
+      {
+        "team": "电梯工A组",
+        "count": 9,
+        "orig": 30064.52,
+        "sys": 29290.32,
+        "final": 29322.58,
+        "diff": 741.94
+      },
+      {
+        "team": "施工班组A组",
+        "count": 2,
+        "orig": 2400.0,
+        "sys": 2350.0,
+        "final": 2350.0,
+        "diff": 50.0
+      },
+      {
+        "team": "涂料A组",
+        "count": 7,
+        "orig": 26600.0,
+        "sys": 0.0,
+        "final": 26600.0,
+        "diff": 0.0
+      },
+      {
+        "team": "施工班组C组",
+        "count": 3,
+        "orig": 18400.0,
+        "sys": 18400.0,
+        "final": 18400.0,
+        "diff": 0.0
+      },
+      {
+        "team": "管理A组",
+        "count": 5,
+        "orig": 0.0,
+        "sys": 0.0,
+        "final": 0.0,
+        "diff": 0.0
+      },
+      {
+        "team": "施工班组E组",
+        "count": 8,
+        "orig": 38100.0,
+        "sys": 38100.0,
+        "final": 38100.0,
+        "diff": 0.0
+      },
+      {
+        "team": "自流平A组",
+        "count": 3,
+        "orig": 0.0,
+        "sys": 3500.0,
+        "final": 0.0,
+        "diff": 0.0
+      },
+      {
+        "team": "施工班组F组",
+        "count": 5,
+        "orig": 17250.0,
+        "sys": 17900.0,
+        "final": 17250.0,
+        "diff": 0.0
+      },
+      {
+        "team": "瓦工A组",
+        "count": 24,
+        "orig": 227500.0,
+        "sys": 228600.0,
+        "final": 227700.0,
+        "diff": -200.0
+      }
+    ]
+  },
+  "midyear_risk": {
+    "total_workers": 272,
+    "total_days": 12966,
+    "risk_dist": {
+      "正常": 257,
+      "超支": 11,
+      "预警": 4
+    },
+    "total_overrun_amount": 18890.0
+  },
+  "aug_roster": {
+    "self_checks": [
+      {
+        "item": "花名册在册人数",
+        "actual": 265,
+        "ref": null,
+        "status": "—"
+      },
+      {
+        "item": "考勤人数",
+        "actual": 172,
+        "ref": 172,
+        "status": "✅"
+      },
+      {
+        "item": "考勤有效天数",
+        "actual": 3041,
+        "ref": 3041,
+        "status": "✅"
+      },
+      {
+        "item": "正向·有考勤无档案人数",
+        "actual": 59,
+        "ref": 59,
+        "status": "✅"
+      },
+      {
+        "item": "正向·有考勤无档案天数",
+        "actual": 713,
+        "ref": 713,
+        "status": "✅"
+      },
+      {
+        "item": "①不参与本表（管理人员）人数",
+        "actual": 5,
+        "ref": 5,
+        "status": "✅"
+      },
+      {
+        "item": "①不参与本表 天数",
+        "actual": 138,
+        "ref": 138,
+        "status": "✅"
+      },
+      {
+        "item": "②上月已发（借调）人数",
+        "actual": 5,
+        "ref": null,
+        "status": "—"
+      },
+      {
+        "item": "反向·在册未出勤人数",
+        "actual": 152,
+        "ref": 152,
+        "status": "✅"
+      },
+      {
+        "item": "补录人数 = ② + ③",
+        "actual": 54,
+        "ref": 54,
+        "status": "✅"
+      },
+      {
+        "item": "补录天数 = ② + ③",
+        "actual": 575,
+        "ref": 575,
+        "status": "✅"
+      },
+      {
+        "item": "应发人数 = 考勤 - 管理 - 空工价",
+        "actual": 165,
+        "ref": 165,
+        "status": "✅"
+      },
+      {
+        "item": "应发天数 = 考勤 - 管理 - 空工价",
+        "actual": 2903,
+        "ref": 2903,
+        "status": "✅"
+      }
+    ],
+    "forward_types": [
+      {
+        "type": "①不参与本表（管理人员班组）",
+        "count": 5,
+        "days": 138
+      },
+      {
+        "type": "②上月已发（借调班组·按单子）",
+        "count": 5,
+        "days": 139
+      },
+      {
+        "type": "③需补花名册",
+        "count": 49,
+        "days": 436
+      }
+    ],
+    "tri_source_dist": {
+      "三源齐全": 110,
+      "有考勤+上报表·花名册无档": 52,
+      "仅考勤·两源都缺": 7,
+      "有考勤+花名册·上报表未报": 3
+    },
+    "team_dist": [
+      {
+        "team": "瓦工B组",
+        "count": 31,
+        "days": 568
+      },
+      {
+        "team": "施工班组B组",
+        "count": 26,
+        "days": 549
+      },
+      {
+        "team": "瓦工A组",
+        "count": 22,
+        "days": 472
+      },
+      {
+        "team": "涂料A组",
+        "count": 12,
+        "days": 259
+      },
+      {
+        "team": "电梯工A组",
+        "count": 9,
+        "days": 259
+      },
+      {
+        "team": "木工A组",
+        "count": 15,
+        "days": 243
+      },
+      {
+        "team": "水电A组",
+        "count": 17,
+        "days": 159
+      },
+      {
+        "team": "普工A组",
+        "count": 5,
+        "days": 146
+      },
+      {
+        "team": "管理A组",
+        "count": 5,
+        "days": 138
+      },
+      {
+        "team": "施工班组E组",
+        "count": 8,
+        "days": 79
+      }
+    ]
+  }
+}
